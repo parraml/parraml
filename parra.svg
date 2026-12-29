@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 96">
+  <title>Parra</title>
+  <path fill="#F28E2B" d="M8 0h3v11h6v74h-6v11H8V85H1V11h7Z"/>
+  <defs>
+    <clipPath id="bowl">
+      <path d="M21 11h13a29 29 0 0 1 0 58H21V61h11v-4H21v-5h13a12 12 0 0 0 0-24H21v-5h11v-4H21Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bowl)">
+    <path fill="#1B1464" d="M21 11h42v58H21z"/>
+    <path fill="#00AEEF" d="M21 15h42v4H21zM21 23h42v34H21zM21 61h42v4H21z"/>
+    <path fill="#00A859" d="M32 17h31v4H32zM28 23h35v5H28zM49 32h14v16H49zM28 52h35v5H28zM32 59h31v4H32z"/>
+    <path fill="#FFD200" d="M35 23h28v8H35zM45 36h18v8H45zM35 49h28v8H35z"/>
+    <path fill="#F28E2B" d="M40 24.5h23v5H40zM46 37.5h17v5H46zM40 50.5h23v5H40z"/>
+    <path fill="#E62129" d="M47 26h16v2H47zM52 39h11v2H52zM47 52h16v2H47z"/>
+  </g>
+</svg>
